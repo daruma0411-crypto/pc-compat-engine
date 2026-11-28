@@ -1,0 +1,64 @@
+{"id": "kakaku_K0001172064", "name": "AMD Ryzen 3 3200G BOX", "old_price": 10380, "new_price": 9980, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001708080", "name": "AMD Ryzen 5 3400G BOX with Wraith Stealth Cooler", "old_price": 10633, "new_price": 10849, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001172062", "name": "AMD Ryzen 5 3600 BOX", "old_price": 26829, "new_price": 26334, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001429754", "name": "AMD Ryzen 5 5600 BOX", "old_price": 20790, "new_price": 18979, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001603513", "name": "AMD Ryzen 5 5600GT BOX", "old_price": 23800, "new_price": 24800, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001763390", "name": "AMD Ryzen 5 7500F BOX", "old_price": 24800, "new_price": 21800, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001603512", "name": "AMD Ryzen 7 5700 BOX", "old_price": 29479, "new_price": 29232, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001429753", "name": "AMD Ryzen 7 5700X BOX", "old_price": 29800, "new_price": 28772, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001507444", "name": "AMD Ryzen 7 7800X3D BOX", "old_price": 53341, "new_price": 53980, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001630332", "name": "AMD Ryzen 7 9700X BOX", "old_price": 41500, "new_price": 39256, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001661801", "name": "AMD Ryzen 7 9800X3D BOX", "old_price": 60117, "new_price": 58356, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001766727", "name": "AMD Ryzen 7 9850X3D BOX", "old_price": 66508, "new_price": 65872, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001630334", "name": "AMD Ryzen 9 5900XT BOX", "old_price": 56300, "new_price": 49956, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001630331", "name": "AMD Ryzen 9 9900X BOX", "old_price": 59124, "new_price": 59989, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001670215", "name": "AMD Ryzen 9 9950X3D BOX", "old_price": 107800, "new_price": 107628, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001578844", "name": "AMD Ryzen Threadripper 7970X BOX", "old_price": 337528, "new_price": 349465, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001578843", "name": "AMD Ryzen Threadripper 7980X BOX", "old_price": 685816, "new_price": 784104, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001702503", "name": "AMD Ryzen Threadripper 9960X BOX", "old_price": 263781, "new_price": 285287, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001702502", "name": "AMD Ryzen Threadripper 9980X BOX", "old_price": 985500, "new_price": 963159, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001344061", "name": "AMD Ryzen Threadripper PRO 3975WX BOX", "old_price": 110784, "new_price": 118218, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001344060", "name": "AMD Ryzen Threadripper PRO 3995WX BOX", "old_price": 539963, "new_price": 582318, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001578842", "name": "AMD Ryzen Threadripper PRO 7965WX BOX", "old_price": 456809, "new_price": 456796, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001578840", "name": "AMD Ryzen Threadripper PRO 7985WX BOX", "old_price": 1250000, "new_price": 1198000, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001701207", "name": "AMD Ryzen Threadripper PRO 9965WX BOX", "old_price": 552000, "new_price": 544635, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001701206", "name": "AMD Ryzen Threadripper PRO 9975WX BOX", "old_price": 699494, "new_price": 776000, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001701205", "name": "AMD Ryzen Threadripper PRO 9985WX BOX", "old_price": 1346953, "new_price": 1505510, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001701204", "name": "AMD Ryzen Threadripper PRO 9995WX BOX", "old_price": 2295000, "new_price": 2294510, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001658286", "name": "インテル Core Ultra 5 245K BOX", "old_price": 34800, "new_price": 29980, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001658284", "name": "インテル Core Ultra 7 265K BOX", "old_price": 44980, "new_price": 42919, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001658285", "name": "インテル Core Ultra 7 265KF BOX", "old_price": 40979, "new_price": 40174, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001679401", "name": "インテル Core Ultra 9 285 BOX", "old_price": 103590, "new_price": 115000, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001658283", "name": "インテル Core Ultra 9 285K BOX", "old_price": 86309, "new_price": 84280, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001395720", "name": "インテル Core i5 12600K BOX", "old_price": 51167, "new_price": 44938, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001596168", "name": "インテル Core i5 14400 BOX", "old_price": 30480, "new_price": 27800, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001596169", "name": "インテル Core i5 14400F BOX", "old_price": 24980, "new_price": 24800, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001577325", "name": "インテル Core i5 14600K BOX", "old_price": 45118, "new_price": 45147, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001577326", "name": "インテル Core i5 14600KF BOX", "old_price": 41672, "new_price": 41656, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001395718", "name": "インテル Core i7 12700K BOX", "old_price": 50450, "new_price": 49748, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001596166", "name": "インテル Core i7 14700F BOX", "old_price": 54490, "new_price": 54980, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001577323", "name": "インテル Core i7 14700K BOX", "old_price": 64602, "new_price": 64800, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001577324", "name": "インテル Core i7 14700KF BOX", "old_price": 58437, "new_price": 59535, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001395716", "name": "インテル Core i9 12900K BOX", "old_price": 63736, "new_price": 62850, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001395717", "name": "インテル Core i9 12900KF BOX", "old_price": 51478, "new_price": 49691, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001577321", "name": "インテル Core i9 14900K BOX", "old_price": 83980, "new_price": 82064, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001577322", "name": "インテル Core i9 14900KF BOX", "old_price": 78980, "new_price": 76944, "type": "price_changed", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001238017", "name": "AMD Ryzen 5 3500 BOX", "last_price": 18980, "type": "delisted", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001661916", "name": "AMD Ryzen 5 5600T BOX", "last_price": 31080, "type": "delisted", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001266237", "name": "AMD Ryzen 7 3800XT BOX", "last_price": 40495, "type": "delisted", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001266236", "name": "AMD Ryzen 9 3900XT BOX", "last_price": 63000, "type": "delisted", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001507442", "name": "AMD Ryzen 9 7950X3D BOX", "last_price": 108000, "type": "delisted", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001578845", "name": "AMD Ryzen Threadripper 7960X BOX", "last_price": 236297, "type": "delisted", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001464948", "name": "AMD Ryzen Threadripper PRO 5965WX BOX", "last_price": 289509, "type": "delisted", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001464947", "name": "AMD Ryzen Threadripper PRO 5975WX BOX", "last_price": 365000, "type": "delisted", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001466165", "name": "AMD Ryzen Threadripper PRO 5995WX BOX", "last_price": 500000, "type": "delisted", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001578841", "name": "AMD Ryzen Threadripper PRO 7995WX BOX", "last_price": 1838000, "type": "delisted", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001413998", "name": "インテル Core i3 12100F BOX", "last_price": 24980, "type": "delisted", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001413988", "name": "インテル Core i9 12900 BOX", "last_price": 73800, "type": "delisted", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001413989", "name": "インテル Core i9 12900F BOX", "last_price": 69960, "type": "delisted", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001431949", "name": "インテル Core i9 12900KS BOX", "last_price": 99079, "type": "delisted", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001506427", "name": "インテル Core i9 13900F BOX", "last_price": 93000, "type": "delisted", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001476106", "name": "インテル Core i9 13900KF BOX", "last_price": 116904, "type": "delisted", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001508680", "name": "インテル Core i9 13900KS BOX", "last_price": 109799, "type": "delisted", "category": "cpu", "date": "2026-11-28-cpu"}
+{"id": "kakaku_K0001596164", "name": "インテル Core i9 14900F BOX", "last_price": 97898, "type": "delisted", "category": "cpu", "date": "2026-11-28-cpu"}
+{"type": "summary", "date": "2026-11-28-cpu", "new_count": 0, "price_changed_count": 45, "delisted_count": 18}
