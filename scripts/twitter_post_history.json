@@ -5175,5 +5175,13 @@
     "has_image": true,
     "post_type": "game",
     "hashtag_count": 2
+  },
+  {
+    "name": "Hollow Knight: Silksong",
+    "posted_at": "2026-12-01T12:12:02.427343",
+    "tweet_text": "初めての自作PC\nHollow Knight: Silksong用ならどのGPU選ぶ？\n\n推奨: GTX 1050 (2GB), R9 380 (2GB)\nコスパ: RTX 4060\n将来性: RTX 4070\n\nhttps://pc-jisaku.com/game/hollow-knight-silksong\n\n#HollowKnightSilksong #自作PC",
+    "has_image": true,
+    "post_type": "game",
+    "hashtag_count": 2
   }
 ]
