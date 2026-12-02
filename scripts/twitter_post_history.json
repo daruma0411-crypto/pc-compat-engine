@@ -5191,5 +5191,13 @@
     "has_image": true,
     "post_type": "question",
     "hashtag_count": 0
+  },
+  {
+    "name": "[opinion]",
+    "posted_at": "2026-12-02T12:23:13.411890",
+    "tweet_text": "中古GPUって買う？買わない？\nマイニング落ちは避けるべき？\n\n気になる人→ https://pc-jisaku.com\n#自作PC #GPU",
+    "has_image": true,
+    "post_type": "question",
+    "hashtag_count": 2
   }
 ]
