@@ -5216,5 +5216,13 @@
     "has_image": false,
     "post_type": "blog",
     "hashtag_count": 2
+  },
+  {
+    "name": "Crusader Kings III",
+    "posted_at": "2026-12-03T12:06:18.122765",
+    "tweet_text": "Crusader Kings III推奨スペック\nGPU: GTX 970 | AMD RX 480 | Intel Arc A580\nCPU: Intel Core i5-8400 | AMD Ryzen 5 1600X\n\nhttps://pc-jisaku.com/game/crusader-kings-iii\n\n#CrusaderKingsIII #Steam",
+    "has_image": true,
+    "post_type": "game",
+    "hashtag_count": 2
   }
 ]
