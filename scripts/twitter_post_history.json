@@ -5207,5 +5207,14 @@
     "has_image": false,
     "post_type": "question",
     "hashtag_count": 2
+  },
+  {
+    "name": "[blog]",
+    "posted_at": "2026-12-03T09:09:47.772801",
+    "tweet_text": "実データで書いた記事\nRTX 4060で遊べる最新ゲーム50選【10月版】\n\n価格.com調べの最新価格入り\nhttps://pc-jisaku.com/blog/20261027-gpu_list-call-of-duty-modern-warfare-ii-rtx-406050picks10month.html\n\n#GPU #ゲーミングPC",
+    "blog_url": "https://pc-jisaku.com/blog/20261027-gpu_list-call-of-duty-modern-warfare-ii-rtx-406050picks10month.html",
+    "has_image": false,
+    "post_type": "blog",
+    "hashtag_count": 2
   }
 ]
