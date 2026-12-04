@@ -5232,5 +5232,13 @@
     "has_image": true,
     "post_type": "question",
     "hashtag_count": 2
+  },
+  {
+    "name": "Assetto Corsa",
+    "posted_at": "2026-12-04T12:33:24.212308",
+    "tweet_text": "Assetto Corsa用にPC組むなら\nDirectX 11 (e.g. AMD 290x, Nvidia GTX 970) + AMD Six-Core CPU, Intel Quad-Core CPUで20万くらい？\n\n詳しいスペック→ https://pc-jisaku.com/game/assetto-corsa\n\n#AssettoCorsa #予算PC",
+    "has_image": true,
+    "post_type": "game",
+    "hashtag_count": 2
   }
 ]
