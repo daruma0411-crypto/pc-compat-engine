@@ -5224,5 +5224,13 @@
     "has_image": true,
     "post_type": "game",
     "hashtag_count": 2
+  },
+  {
+    "name": "[opinion]",
+    "posted_at": "2026-12-04T03:08:29.054222",
+    "tweet_text": "BTOと自作、初心者にはどっちを勧める？\n自作の達成感は代えがたいけど\n\nちなみに診断できる→ https://pc-jisaku.com\n#GPU #自作PC",
+    "has_image": true,
+    "post_type": "question",
+    "hashtag_count": 2
   }
 ]
