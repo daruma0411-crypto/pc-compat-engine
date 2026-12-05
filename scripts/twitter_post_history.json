@@ -5240,5 +5240,13 @@
     "has_image": true,
     "post_type": "game",
     "hashtag_count": 2
+  },
+  {
+    "name": "It Takes Two Friend's Pass",
+    "posted_at": "2026-12-05T03:08:29.776905",
+    "tweet_text": "初めての自作PC\nIt Takes Two Friend's Pass用ならどのGPU選ぶ？\n\n推奨: Nvidia GTX 980\nコスパ: RTX 4060\n将来性: RTX 4070\n\nhttps://pc-jisaku.com/game/it-takes-two-friends-pass\n\n#ItTakesTwoFriendsPass #GPU比較",
+    "has_image": true,
+    "post_type": "game",
+    "hashtag_count": 2
   }
 ]
