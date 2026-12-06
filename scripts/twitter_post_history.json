@@ -5273,5 +5273,13 @@
     "has_image": false,
     "post_type": "blog",
     "hashtag_count": 2
+  },
+  {
+    "name": "Beat Saber",
+    "posted_at": "2026-12-06T12:07:34.448666",
+    "tweet_text": "Beat Saber\n重いけど面白い\n\n推奨→ https://pc-jisaku.com/game/beat-saber\n\n#BeatSaber #PCゲーム",
+    "has_image": true,
+    "post_type": "game",
+    "hashtag_count": 2
   }
 ]
