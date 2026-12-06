@@ -5264,5 +5264,14 @@
     "has_image": true,
     "post_type": "question",
     "hashtag_count": 0
+  },
+  {
+    "name": "[blog]",
+    "posted_at": "2026-12-06T09:03:18.883286",
+    "tweet_text": "ブログ更新\n予算8万円で組む最強ゲーミングPC構成【2026年10月版】\n\nhttps://pc-jisaku.com/blog/20261025-budget_build-fortnite-budget8manbestpc2026y10month.html\n\n#PCパーツ #自作PC",
+    "blog_url": "https://pc-jisaku.com/blog/20261025-budget_build-fortnite-budget8manbestpc2026y10month.html",
+    "has_image": false,
+    "post_type": "blog",
+    "hashtag_count": 2
   }
 ]
