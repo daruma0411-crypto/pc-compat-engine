@@ -5281,5 +5281,14 @@
     "has_image": true,
     "post_type": "game",
     "hashtag_count": 2
+  },
+  {
+    "name": "[blog]",
+    "posted_at": "2026-12-07T03:35:35.432384",
+    "tweet_text": "これ需要あると思う\n\n【週刊】PCパーツ価格ウォッチ 2026年12月第2週\nhttps://pc-jisaku.com/blog/20261206-weekly_report-pcparts-price-watch-2026y12monthweek2.html\n\n#ブログ更新 #GPU",
+    "blog_url": "https://pc-jisaku.com/blog/20261206-weekly_report-pcparts-price-watch-2026y12monthweek2.html",
+    "has_image": false,
+    "post_type": "blog",
+    "hashtag_count": 2
   }
 ]
