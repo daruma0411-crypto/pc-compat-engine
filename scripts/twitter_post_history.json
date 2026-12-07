@@ -5290,5 +5290,13 @@
     "has_image": false,
     "post_type": "blog",
     "hashtag_count": 2
+  },
+  {
+    "name": "Dying Light",
+    "posted_at": "2026-12-07T09:19:03.022706",
+    "tweet_text": "Dying Lightのフレームレート出ない問題\nVSync切ったら改善した\n\n推奨GPU: GTX 780\nhttps://pc-jisaku.com/game/dying-light\n\n#DyingLight #PC不具合",
+    "has_image": true,
+    "post_type": "game",
+    "hashtag_count": 2
   }
 ]
