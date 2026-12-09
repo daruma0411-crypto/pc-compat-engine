@@ -5315,5 +5315,13 @@
     "has_image": true,
     "post_type": "question",
     "hashtag_count": 0
+  },
+  {
+    "name": "HITMAN World of Assassination",
+    "posted_at": "2026-12-09T09:33:14.658168",
+    "tweet_text": "予算5万円でHITMAN World of Assassination動かせる？\n\n推奨スペック:\nGPU: Nvidia GPU GTX 1070\nRAM: 16GB\n\nあなたのPC診断↓\nhttps://pc-jisaku.com/game/hitman-world-of-assassination\n\n#HITMANWorldofAssassination #コスパPC",
+    "has_image": true,
+    "post_type": "game",
+    "hashtag_count": 2
   }
 ]
