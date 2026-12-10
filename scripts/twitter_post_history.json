@@ -5331,5 +5331,14 @@
     "has_image": true,
     "post_type": "question",
     "hashtag_count": 2
+  },
+  {
+    "name": "[blog]",
+    "posted_at": "2026-12-10T09:31:14.759560",
+    "tweet_text": "今日のPC記事\n「ドラゴンズドグマ2」が重い・カクつく原因と解決策5選\n\nhttps://pc-jisaku.com/blog/20261103-performance-dragons-dogma-2-2-heavy-lag-fix5picks.html\n\n#ブログ更新 #ゲーミングPC",
+    "blog_url": "https://pc-jisaku.com/blog/20261103-performance-dragons-dogma-2-2-heavy-lag-fix5picks.html",
+    "has_image": false,
+    "post_type": "blog",
+    "hashtag_count": 2
   }
 ]
